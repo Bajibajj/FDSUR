@@ -1,0 +1,4 @@
+numpy==1.26.4
+scipy==1.16.0
+scikit-learn==1.8.0
+pydacefit==1.0.1
